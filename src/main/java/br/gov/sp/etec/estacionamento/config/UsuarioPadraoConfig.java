@@ -12,10 +12,10 @@ import br.gov.sp.etec.estacionamento.service.UsuarioService;
 @Configuration
 public class UsuarioPadraoConfig {
 
-    @Value("${app.admin.email}")
+    @Value("${app.admin.email:admin@estacionamento.com}")
     private String emailAdmin;
 
-    @Value("${app.admin.senha}")
+    @Value("${app.admin.senha:1234!}")
     private String senhaAdmin;
 
     @Bean
